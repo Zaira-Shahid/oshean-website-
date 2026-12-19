@@ -6,9 +6,9 @@ const display = "font-display";
 
 export function ChoosePath() {
   const paths = [
-    { title: "I want to learn", text: "Courses, competency programmes, diplomas and certificates.", cta: "Find a course →", href: "#training", icon: "cap", top: "#f2b705", bg: "#fef3d2", fg: "#8a6400" },
-    { title: "My company needs a service", text: "Testing, inspection, audits, fire safety and environment.", cta: "See services →", href: "#services", icon: "shield", top: "#1f6fb2", bg: "#e3eef8", fg: "#164f80" },
-    { title: "I want to partner", text: "Institutes, schools, companies and training providers.", cta: "Become a partner →", href: "#partner", icon: "handshake", top: "#ff6a13", bg: "#ffe9dc", fg: "#b4430a" },
+    { title: "I want to learn", text: "Courses, competency programmes, diplomas and certificates.", cta: "Find a course →", href: "/training", icon: "cap", top: "#f2b705", bg: "#fef3d2", fg: "#8a6400" },
+    { title: "My company needs a service", text: "Testing, inspection, audits, fire safety and environment.", cta: "See services →", href: "/services", icon: "shield", top: "#1f6fb2", bg: "#e3eef8", fg: "#164f80" },
+    { title: "I want to partner", text: "Institutes, schools, companies and training providers.", cta: "Become a partner →", href: "/contact", icon: "handshake", top: "#ff6a13", bg: "#ffe9dc", fg: "#b4430a" },
   ] as const;
   return (
     <section className="bg-white">
@@ -39,7 +39,7 @@ export function About() {
         <div className="min-w-0 flex-[1_1_440px]">
           <p className="eyebrow text-rust">Who we are</p>
           <h2 className="h2 mb-4">Safety, quality and skills — one organisation</h2>
-          <p className="lead mb-7">[Two lines about OSHEAN: registered with SECP, serving clients in Pakistan and internationally.]</p>
+          <p className="lead mb-7">We help organisations improve performance, protect people, manage risk and meet applicable requirements.</p>
           <div className="mb-7 grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-3.5">
             <div className="card p-5">
               <p className="mb-1.5 font-bold text-navy">Vision</p>
@@ -50,7 +50,7 @@ export function About() {
               <p className="m-0 text-[15px] leading-snug text-muted">Quality-driven education, technical services and business solutions.</p>
             </div>
           </div>
-          <a href="#about-more" className="link-arrow">More about OSHEAN →</a>
+          <a href="/about" className="link-arrow">More about OSHEAN →</a>
         </div>
       </div>
     </section>
@@ -100,7 +100,7 @@ export function FeaturedCourses() {
             <p className="eyebrow text-[#8a6400]">Featured training</p>
             <h2 className="h2">Upcoming courses</h2>
           </div>
-          <a href="#calendar" className="link-arrow">Full training calendar →</a>
+          <a href="/training" className="link-arrow">Full training calendar →</a>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-5">
           {featuredCourses.map((c) => (
@@ -110,7 +110,7 @@ export function FeaturedCourses() {
                 <span className="mb-2.5 inline-block rounded-md bg-[#fef3d2] px-2 py-1 text-xs font-semibold text-amber-dark">{c.level}</span>
                 <h3 className={`${display} mb-1.5 text-xl font-bold text-navy`}>{c.title}</h3>
                 <p className="mb-3.5 text-sm text-muted">{c.mode} · [NEXT DATE]</p>
-                <a href="#course" className="link-arrow text-[15px]">View course →</a>
+                <a href={`/training/${c.slug}`} className="link-arrow text-[15px]">View course →</a>
               </div>
             </article>
           ))}
@@ -122,8 +122,8 @@ export function FeaturedCourses() {
 
 export function Services() {
   const flagships = [
-    { title: "Fire safety", text: "Everything from the extinguisher on the wall to the plan on the day.", href: "#fire", icon: "fire", color: "#d7263d", dark: "#8f1424", bg: "#fff1f3", border: "#f7c9cf", tags: ["Inspection", "Installation", "Training", "Emergency plans"], cta: "Explore fire safety →" },
-    { title: "Environment & sustainability", text: "Meet environmental rules today and plan for a lower-carbon tomorrow.", href: "#env", icon: "leaf", color: "#2e9e5b", dark: "#1b6b3d", bg: "#eef8f2", border: "#c3e6d1", tags: ["Compliance", "Waste management", "Carbon footprint", "ISO 14001"], cta: "Explore environment →" },
+    { title: "Fire safety", text: "Everything from the extinguisher on the wall to the plan on the day.", href: "/services/fire-safety", icon: "fire", color: "#d7263d", dark: "#8f1424", bg: "#fff1f3", border: "#f7c9cf", tags: ["Inspection", "Installation", "Training", "Emergency plans"], cta: "Explore fire safety →" },
+    { title: "Environment & sustainability", text: "Meet environmental rules today and plan for a lower-carbon tomorrow.", href: "/services/environment", icon: "leaf", color: "#2e9e5b", dark: "#1b6b3d", bg: "#eef8f2", border: "#c3e6d1", tags: ["Compliance", "Waste management", "Carbon footprint", "ISO 14001"], cta: "Explore environment →" },
   ] as const;
   return (
     <section id="services" className="bg-white">
@@ -197,7 +197,7 @@ export function Skills() {
               </li>
             ))}
           </ol>
-          <a href="#skills" className="btn btn-brand">Explore skill programmes</a>
+          <a href="/training/competency-programmes" className="btn btn-brand">Explore skill programmes</a>
         </div>
         <Photo alt="OSHEAN trainees on site" brief="Photo: OSHEAN trainees on site" className="min-w-0 max-h-[560px] flex-[1_1_420px] rounded-xl [aspect-ratio:4/5]" />
       </div>
@@ -214,7 +214,7 @@ export function Resources() {
             <p className="eyebrow text-blue-dark">Resources</p>
             <h2 className="h2">News, webinars and events</h2>
           </div>
-          <a href="#resources-all" className="link-arrow">All resources →</a>
+          <a href="/resources" className="link-arrow">All resources →</a>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-5">
           {resources.map((r) => (

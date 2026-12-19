@@ -2,10 +2,10 @@ import Icon from "./Icon";
 import Photo from "./Photo";
 
 const chips = [
-  { label: "Fire safety", href: "#fire", bg: "#fde7e9", fg: "#8f1424" },
-  { label: "ISO 45001", href: "#iso", bg: "#e3eef8", fg: "#164f80" },
-  { label: "Work at height", href: "#wah", bg: "#fef3d2", fg: "#6b4e00" },
-  { label: "Environment", href: "#env", bg: "#e2f4ea", fg: "#1b6b3d" },
+  { label: "Fire safety", href: "/services/fire-safety", bg: "#fde7e9", fg: "#8f1424" },
+  { label: "ISO 45001", href: "/training/iso-45001", bg: "#e3eef8", fg: "#164f80" },
+  { label: "Work at height", href: "/training/work-at-height", bg: "#fef3d2", fg: "#6b4e00" },
+  { label: "Environment", href: "/services/environment", bg: "#e2f4ea", fg: "#1b6b3d" },
 ];
 
 const modes = [
@@ -37,13 +37,14 @@ export default function Hero() {
 
           <form
             role="search"
-            action="#search"
+            action="/search"
             className="flex min-h-[60px] max-w-[560px] items-center gap-3 rounded-xl border-2 border-navy bg-white py-1 pl-[18px] pr-2"
           >
             <Icon name="search" size={22} className="text-navy" />
             <label className="min-w-0 flex-1">
               <span className="sr-only">Search training and services</span>
               <input
+                name="q"
                 type="search"
                 placeholder="e.g. fire safety, ISO 45001, work at height"
                 className="w-full min-w-0 border-0 bg-transparent text-base outline-none"
@@ -63,10 +64,10 @@ export default function Hero() {
           </div>
 
           <div className="flex flex-wrap gap-3">
-            <a href="#training" className="btn btn-navy">
+            <a href="/training" className="btn btn-navy">
               Explore training <Icon name="arrow" size={18} />
             </a>
-            <a href="#services" className="btn btn-outline">
+            <a href="/services" className="btn btn-outline">
               Explore services
             </a>
           </div>
@@ -103,8 +104,8 @@ export default function Hero() {
             className="absolute left-0 top-[9%] flex w-[74%] items-end rounded-3xl border-[6px] border-white !bg-[#c9d8e5] pb-[22px] [aspect-ratio:4/3.2]"
           />
           <a
-            href="#video"
-            aria-label="Play training video"
+            href="/training"
+            aria-label="See training courses"
             className="absolute left-[31%] top-[31%] flex size-[72px] items-center justify-center rounded-full border-[6px] border-white bg-brand text-navy hover:no-underline"
           >
             <Icon name="play" size={26} />

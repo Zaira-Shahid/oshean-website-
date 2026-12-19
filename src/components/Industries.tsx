@@ -43,7 +43,7 @@ export default function Industries() {
                   </li>
                 ))}
               </ul>
-              <a href="#partner" className="btn btn-navy">Talk to an industry expert</a>
+              <a href="/contact" className="btn btn-navy">Talk to an industry expert</a>
             </div>
           </div>
         </div>

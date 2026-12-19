@@ -30,10 +30,10 @@ export const hierarchy = [
 ];
 
 export const featuredCourses = [
-  { title: "Fire safety", level: "Awareness · 1 day", mode: "Classroom", brief: "Photo: fire extinguisher practical" },
-  { title: "First aid", level: "Awareness · 1 day", mode: "In-house", brief: "Photo: CPR practice on manikin" },
-  { title: "Work at height", level: "Awareness · 1 day", mode: "Classroom", brief: "Photo: harness and scaffold" },
-  { title: "Fire safety & emergency response", level: "Professional · 5 days", mode: "Blended", brief: "Photo: safe lifting demo" },
+  { slug: "fire-safety-awareness", title: "Fire safety", level: "Awareness · 1 day", mode: "Classroom", brief: "Photo: fire extinguisher practical" },
+  { slug: "first-aid", title: "First aid", level: "Awareness · 1 day", mode: "In-house", brief: "Photo: CPR practice on manikin" },
+  { slug: "work-at-height", title: "Work at height", level: "Awareness · 1 day", mode: "Classroom", brief: "Photo: harness and scaffold" },
+  { slug: "fire-emergency-response", title: "Fire safety & emergency response", level: "Professional · 5 days", mode: "Blended", brief: "Photo: safe lifting demo" },
 ];
 
 export type ServiceTile = {
@@ -50,12 +50,12 @@ export type ServiceTile = {
 };
 
 export const serviceTiles: ServiceTile[] = [
-  { title: "Testing", text: "Laboratory, material, environmental and industrial testing.", href: "#testing", icon: "flask", cta: "Learn more →", color: "#3fa7d6", tint: "#eef8fd", border: "#c6e6f5", dark: "#0e5e86" },
-  { title: "Inspection", text: "Workplace, equipment, machinery and safety inspections.", href: "#inspection", icon: "inspect", cta: "Learn more →", color: "#1f6fb2", tint: "#eef4fb", border: "#c9dcef", dark: "#164f80" },
-  { title: "Audit & assessment", text: "QHSE, ISO, compliance and supplier audits; gap assessments.", href: "#audit", icon: "clipboard", cta: "Learn more →", color: "#0b2545", tint: "#eef1f6", border: "#cdd5e1", dark: "#0b2545" },
-  { title: "Consulting", text: "ISO 9001, 14001 and 45001 systems, policies and readiness.", href: "#consulting", icon: "chat", cta: "Learn more →", color: "#ff6a13", tint: "#fff4ec", border: "#fbd3b9", dark: "#b4430a", iconColor: "#0b2545" },
-  { title: "Manpower sourcing", text: "Trained HSE officers, fire watchers and site safety staff.", href: "#manpower", icon: "people", cta: "Learn more →", color: "#f2b705", tint: "#fffaeb", border: "#f5de95", dark: "#6b4e00", iconColor: "#0b2545" },
-  { title: "HSE equipment supply", text: "PPE, fire equipment and safety signage.", href: "#equipment", icon: "helmet", cta: "Learn more →", color: "#5b6770", tint: "#f2f4f6", border: "#d5dbe0", dark: "#3d4a55" },
+  { title: "Testing", text: "Laboratory, material, environmental and industrial testing.", href: "/services/testing", icon: "flask", cta: "Learn more →", color: "#3fa7d6", tint: "#eef8fd", border: "#c6e6f5", dark: "#0e5e86" },
+  { title: "Inspection", text: "Workplace, equipment, machinery and safety inspections.", href: "/services/inspection", icon: "inspect", cta: "Learn more →", color: "#1f6fb2", tint: "#eef4fb", border: "#c9dcef", dark: "#164f80" },
+  { title: "Audit & assessment", text: "QHSE, ISO, compliance and supplier audits; gap assessments.", href: "/services/audit", icon: "clipboard", cta: "Learn more →", color: "#0b2545", tint: "#eef1f6", border: "#cdd5e1", dark: "#0b2545" },
+  { title: "Consulting", text: "ISO 9001, 14001 and 45001 systems, policies and readiness.", href: "/services/consulting", icon: "chat", cta: "Learn more →", color: "#ff6a13", tint: "#fff4ec", border: "#fbd3b9", dark: "#b4430a", iconColor: "#0b2545" },
+  { title: "Manpower sourcing", text: "Trained HSE officers, fire watchers and site safety staff.", href: "/services/manpower", icon: "people", cta: "Learn more →", color: "#f2b705", tint: "#fffaeb", border: "#f5de95", dark: "#6b4e00", iconColor: "#0b2545" },
+  { title: "HSE equipment supply", text: "PPE, fire equipment and safety signage.", href: "/services/equipment", icon: "helmet", cta: "Learn more →", color: "#5b6770", tint: "#f2f4f6", border: "#d5dbe0", dark: "#3d4a55" },
 ];
 
 export const resources = [
@@ -65,7 +65,7 @@ export const resources = [
 ];
 
 export const footerColumns = [
-  { title: "Training", links: ["Awareness courses", "Professional courses", "Diplomas", "Training calendar"] },
-  { title: "Services", links: ["Fire safety", "Environment", "Testing & inspection", "Audit & consulting"] },
-  { title: "OSHEAN", links: ["About", "Policies", "Careers", "Contact"] },
+  { title: "Training", links: [["Awareness courses", "/training"], ["Professional courses", "/training"], ["Diplomas", "/training/diplomas"], ["Certification", "/certification"]] },
+  { title: "Services", links: [["Fire safety", "/services/fire-safety"], ["Environment", "/services/environment"], ["Testing & inspection", "/services/testing"], ["Audit & consulting", "/services/audit"]] },
+  { title: "OSHEAN", links: [["About", "/about"], ["Policies", "/policies"], ["Careers", "/careers"], ["Contact", "/contact"]] },
 ];
