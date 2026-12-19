@@ -54,6 +54,11 @@ body {
   outline-offset: 2px;
 }
 
+/* Search boxes show focus on their own border, not with the orange ring. */
+input[type="search"]:focus-visible {
+  outline: none;
+}
+
 @layer components {
   .wrap {
     max-width: 1240px;

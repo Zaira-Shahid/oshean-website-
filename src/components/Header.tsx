@@ -32,7 +32,7 @@ export default function Header() {
           <span className="font-display text-2xl font-extrabold tracking-tight text-navy">OSHEAN</span>
         </Link>
 
-        <form action="/search" role="search" className="hidden min-h-12 flex-[1_1_320px] items-center gap-2.5 rounded-[10px] border border-line-2 bg-mist px-4 md:flex">
+        <form action="/search" role="search" className="hidden min-h-12 flex-[1_1_320px] items-center gap-2.5 rounded-[10px] border border-line-2 bg-mist px-4 focus-within:border-navy md:flex">
           <Icon name="search" size={20} className="text-[#5b6770]" />
           <input name="q" type="search" aria-label="Search" placeholder="Search courses, services, standards…" className="min-w-0 flex-1 border-0 bg-transparent text-[15px] outline-none" />
         </form>

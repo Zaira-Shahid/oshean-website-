@@ -38,7 +38,7 @@ export default function Hero() {
           <form
             role="search"
             action="/search"
-            className="flex min-h-[60px] max-w-[560px] items-center gap-3 rounded-xl border-2 border-navy bg-white py-1 pl-[18px] pr-2"
+            className="flex min-h-[60px] max-w-[560px] items-center gap-3 rounded-xl border-2 border-navy bg-white py-1 pl-[18px] pr-2 focus-within:ring-4 focus-within:ring-navy/15"
           >
             <Icon name="search" size={22} className="text-navy" />
             <label className="min-w-0 flex-1">
