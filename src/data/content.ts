@@ -65,7 +65,8 @@ export const resources = [
 ];
 
 export const footerColumns = [
-  { title: "Training", links: [["Awareness courses", "/training"], ["Professional courses", "/training"], ["Diplomas", "/training/diplomas"], ["Certification", "/certification"]] },
-  { title: "Services", links: [["Fire safety", "/services/fire-safety"], ["Environment", "/services/environment"], ["Testing & inspection", "/services/testing"], ["Audit & consulting", "/services/audit"]] },
-  { title: "OSHEAN", links: [["About", "/about"], ["Policies", "/policies"], ["Careers", "/careers"], ["Contact", "/contact"]] },
+  { title: "Training", links: [["Training areas", "/training#areas"], ["Training methods", "/training#methods"], ["Training calendar", "/training#calendar"], ["Training assessment", "/training#assessment"]] },
+  { title: "Qualifications", links: [["Awards", "/qualifications#awards"], ["Certifications", "/qualifications#certifications"], ["Diplomas", "/qualifications#diplomas"], ["Masters", "/qualifications#masters"]] },
+  { title: "Services", links: [["Testing & inspection", "/services#testing"], ["Auditing & consulting", "/services#auditing"], ["Assurance", "/services#assurance"], ["Industry solutions", "/industries"]] },
+  { title: "OSHEAN", links: [["About", "/about"], ["Resources", "/resources"], ["Careers", "/careers"], ["Contact", "/contact"]] },
 ];

@@ -10,7 +10,7 @@ export default function Industries() {
   const sel = industries[active];
   return (
     <section id="industries" className="bg-mist">
-      <div className="wrap py-16 md:py-[88px]">
+      <div className="wrap py-16 md:py-20">
         <p className="eyebrow text-[#3d4a55]">Industries</p>
         <h2 className="h2 mb-8">Built for your industry</h2>
         <div className="flex flex-wrap gap-6">
@@ -32,7 +32,7 @@ export default function Industries() {
             })}
           </div>
           <div role="tabpanel" className="card flex min-w-0 flex-[3_1_520px] flex-wrap gap-7 p-7">
-            <Photo alt={`${sel.name} industry`} brief="Photo from this industry" className="min-w-0 flex-[1_1_280px] rounded-xl [aspect-ratio:4/3]" />
+            <Photo alt={`${sel.name} industry`} brief="Real photo from this industry" className="min-w-0 flex-[1_1_280px] rounded-xl [aspect-ratio:4/3]" />
             <div className="min-w-0 flex-[1_1_260px]">
               <h3 className="mb-4 font-display text-[26px] font-bold text-navy">{sel.name}</h3>
               <ul className="mb-6 flex list-none flex-col gap-3 p-0">

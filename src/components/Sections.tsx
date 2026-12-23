@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Icon from "./Icon";
 import Photo from "./Photo";
 import { featuredCourses, hierarchy, resources, serviceTiles } from "@/data/content";
@@ -16,14 +17,14 @@ export function ChoosePath() {
         <h2 className="h2 mb-8 text-center">Choose your path</h2>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-5">
           {paths.map((p) => (
-            <a key={p.title} href={p.href} style={{ borderTop: `5px solid ${p.top}` }} className="card block rounded-t-none p-8 transition-shadow hover:no-underline hover:shadow-md">
+            <Link key={p.title} href={p.href} style={{ borderTop: `5px solid ${p.top}` }} className="card block rounded-t-none p-8 transition-shadow hover:no-underline hover:shadow-md">
               <div style={{ background: p.bg, color: p.fg }} className="mb-5 flex size-14 items-center justify-center rounded-[14px]">
                 <Icon name={p.icon} size={28} />
               </div>
               <h3 className={`${display} mb-2 text-2xl font-bold text-navy`}>{p.title}</h3>
               <p className="mb-4 text-base leading-relaxed text-muted">{p.text}</p>
               <span className="link-arrow">{p.cta}</span>
-            </a>
+            </Link>
           ))}
         </div>
       </div>
@@ -34,7 +35,7 @@ export function ChoosePath() {
 export function About() {
   return (
     <section id="about" className="bg-mist">
-      <div className="wrap flex flex-wrap items-center gap-14 py-16 md:py-[88px]">
+      <div className="wrap flex flex-wrap items-center gap-14 py-16 md:py-20">
         <Photo alt="OSHEAN trainer with learners" brief="Photo: OSHEAN team or trainer with learners" className="min-w-0 flex-[1_1_420px] rounded-xl [aspect-ratio:5/4]" />
         <div className="min-w-0 flex-[1_1_440px]">
           <p className="eyebrow text-rust">Who we are</p>
@@ -50,7 +51,7 @@ export function About() {
               <p className="m-0 text-[15px] leading-snug text-muted">Quality-driven education, technical services and business solutions.</p>
             </div>
           </div>
-          <a href="/about" className="link-arrow">More about OSHEAN →</a>
+          <Link href="/about" className="link-arrow">More about OSHEAN →</Link>
         </div>
       </div>
     </section>
@@ -60,7 +61,7 @@ export function About() {
 export function DigitalSafety() {
   return (
     <section className="bg-navy text-white">
-      <div className="wrap py-16 md:py-[88px]">
+      <div className="wrap py-16 md:py-20">
         <div className="mb-10 flex flex-wrap items-end gap-x-14 gap-y-6">
           <div className="min-w-0 flex-[1_1_460px]">
             <p className="eyebrow text-sky">The new era of HSE</p>
@@ -93,14 +94,14 @@ export function DigitalSafety() {
 
 export function FeaturedCourses() {
   return (
-    <section className="bg-mist">
-      <div className="wrap py-16 md:py-[88px]">
+    <section className="bg-white">
+      <div className="wrap py-16 md:py-20">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="eyebrow text-[#8a6400]">Featured training</p>
+            <p className="eyebrow text-[#8a6400]">Featured courses</p>
             <h2 className="h2">Upcoming courses</h2>
           </div>
-          <a href="/training" className="link-arrow">Full training calendar →</a>
+          <Link href="/training" className="link-arrow">Full training calendar →</Link>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-5">
           {featuredCourses.map((c) => (
@@ -110,7 +111,7 @@ export function FeaturedCourses() {
                 <span className="mb-2.5 inline-block rounded-md bg-[#fef3d2] px-2 py-1 text-xs font-semibold text-amber-dark">{c.level}</span>
                 <h3 className={`${display} mb-1.5 text-xl font-bold text-navy`}>{c.title}</h3>
                 <p className="mb-3.5 text-sm text-muted">{c.mode} · [NEXT DATE]</p>
-                <a href={`/training/${c.slug}`} className="link-arrow text-[15px]">View course →</a>
+                <Link href={`/training/${c.slug}`} className="link-arrow text-[15px]">View course →</Link>
               </div>
             </article>
           ))}
@@ -127,7 +128,7 @@ export function Services() {
   ] as const;
   return (
     <section id="services" className="bg-white">
-      <div className="wrap py-16 md:py-[88px]">
+      <div className="wrap py-16 md:py-20">
         <div className="mb-9 flex flex-wrap items-end justify-between gap-x-12 gap-y-4">
           <div className="min-w-0 flex-[1_1_420px]">
             <p className="eyebrow text-blue-dark">Services</p>
@@ -138,7 +139,7 @@ export function Services() {
 
         <div className="mb-4 flex flex-wrap gap-4">
           {flagships.map((f) => (
-            <a key={f.title} href={f.href} style={{ background: f.bg, border: `1px solid ${f.border}`, borderTop: `6px solid ${f.color}` }} className="flex min-w-0 flex-[1_1_460px] flex-col gap-3.5 rounded-b-[18px] p-8 hover:no-underline">
+            <Link key={f.title} href={f.href} style={{ background: f.bg, border: `1px solid ${f.border}`, borderTop: `6px solid ${f.color}` }} className="flex min-w-0 flex-[1_1_460px] flex-col gap-3.5 rounded-b-[18px] p-8 hover:no-underline">
               <div className="flex items-center justify-between gap-3">
                 <span style={{ background: f.color }} className="flex size-[60px] items-center justify-center rounded-2xl text-white">
                   <Icon name={f.icon} size={30} />
@@ -153,20 +154,20 @@ export function Services() {
                 ))}
               </div>
               <span style={{ color: f.dark }} className="mt-1 text-[15px] font-semibold">{f.cta}</span>
-            </a>
+            </Link>
           ))}
         </div>
 
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] gap-4">
           {serviceTiles.map((s) => (
-            <a key={s.title} href={s.href} style={{ background: s.tint, border: `1px solid ${s.border}`, borderTop: `5px solid ${s.color}` }} className="flex flex-col gap-3 rounded-b-2xl p-[26px] hover:no-underline">
+            <Link key={s.title} href={s.href} style={{ background: s.tint, border: `1px solid ${s.border}`, borderTop: `5px solid ${s.color}` }} className="flex flex-col gap-3 rounded-b-2xl p-[26px] hover:no-underline">
               <span style={{ background: s.color, color: s.iconColor ?? "#fff" }} className="flex size-[50px] items-center justify-center rounded-[14px]">
                 <Icon name={s.icon} size={26} />
               </span>
               <h3 className={`${display} m-0 text-[21px] font-bold text-navy`}>{s.title}</h3>
               <p className="m-0 text-[15px] leading-snug text-muted">{s.text}</p>
               <span style={{ color: s.dark }} className="text-sm font-semibold">{s.cta}</span>
-            </a>
+            </Link>
           ))}
         </div>
       </div>
@@ -179,7 +180,7 @@ export function Skills() {
   const steps = ["Enrol", "Train & assess", "Placement support"];
   return (
     <section className="bg-white">
-      <div className="wrap flex flex-wrap items-center gap-14 py-16 md:py-[88px]">
+      <div className="wrap flex flex-wrap items-center gap-14 py-16 md:py-20">
         <div className="min-w-0 flex-[1_1_460px]">
           <p className="eyebrow text-[#8a6400]">Skills &amp; job placement</p>
           <h2 className="h2 mb-4">Learn a skill. Get site-ready.</h2>
@@ -197,7 +198,7 @@ export function Skills() {
               </li>
             ))}
           </ol>
-          <a href="/training/competency-programmes" className="btn btn-brand">Explore skill programmes</a>
+          <Link href="/training/competency-programmes" className="btn btn-brand">Explore skill programmes</Link>
         </div>
         <Photo alt="OSHEAN trainees on site" brief="Photo: OSHEAN trainees on site" className="min-w-0 max-h-[560px] flex-[1_1_420px] rounded-xl [aspect-ratio:4/5]" />
       </div>
@@ -208,13 +209,13 @@ export function Skills() {
 export function Resources() {
   return (
     <section id="resources" className="bg-mist">
-      <div className="wrap py-16 md:py-[88px]">
+      <div className="wrap py-16 md:py-20">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow text-blue-dark">Resources</p>
-            <h2 className="h2">News, webinars and events</h2>
+            <h2 className="h2">Latest news & resources</h2>
           </div>
-          <a href="/resources" className="link-arrow">All resources →</a>
+          <Link href="/resources" className="link-arrow">All resources →</Link>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-5">
           {resources.map((r) => (

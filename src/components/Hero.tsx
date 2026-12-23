@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Icon from "./Icon";
 import Photo from "./Photo";
 
@@ -25,10 +26,10 @@ const railIcons = [
 export default function Hero() {
   return (
     <section id="top" className="bg-mist">
-      <div className="wrap flex flex-wrap items-center gap-12 py-12 md:py-[72px]">
+      <div className="wrap flex flex-wrap items-center gap-12 py-12 md:py-16">
         <div className="min-w-0 flex-[1_1_480px]">
           <p className="eyebrow text-rust">People · Business · Environment</p>
-          <h1 className="mb-5 font-display text-[38px] font-extrabold leading-[1.08] tracking-[-0.025em] text-navy md:text-[56px]">
+          <h1 className="mb-5 font-display text-[38px] font-extrabold leading-[1.08] tracking-[-0.025em] text-navy md:text-[49px]">
             What do you want to learn or solve today?
           </h1>
           <p className="lead mb-7">
@@ -57,19 +58,19 @@ export default function Hero() {
 
           <div className="mb-8 mt-4 flex flex-wrap gap-2">
             {chips.map((c) => (
-              <a key={c.href} href={c.href} style={{ background: c.bg, color: c.fg }} className="rounded-full px-3 py-1.5 text-[13px] font-medium hover:no-underline">
+              <Link key={c.href} href={c.href} style={{ background: c.bg, color: c.fg }} className="rounded-full px-3 py-1.5 text-[13px] font-medium hover:no-underline">
                 {c.label}
-              </a>
+              </Link>
             ))}
           </div>
 
           <div className="flex flex-wrap gap-3">
-            <a href="/training" className="btn btn-navy">
+            <Link href="/training" className="btn btn-navy">
               Explore training <Icon name="arrow" size={18} />
-            </a>
-            <a href="/services" className="btn btn-outline">
-              Explore services
-            </a>
+            </Link>
+            <Link href="/qualifications" className="btn btn-outline">
+              View qualifications
+            </Link>
           </div>
 
           <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2.5 border-t border-[#d5dde4] pt-6 text-sm font-medium text-[#3d4a55]">
@@ -103,13 +104,13 @@ export default function Hero() {
             brief="Video: live training"
             className="absolute left-0 top-[9%] flex w-[74%] items-end rounded-3xl border-[6px] border-white !bg-[#c9d8e5] pb-[22px] [aspect-ratio:4/3.2]"
           />
-          <a
+          <Link
             href="/training"
             aria-label="See training courses"
             className="absolute left-[31%] top-[31%] flex size-[72px] items-center justify-center rounded-full border-[6px] border-white bg-brand text-navy hover:no-underline"
           >
             <Icon name="play" size={26} />
-          </a>
+          </Link>
           <Photo
             alt="Fire drill on site"
             brief="Photo: fire drill on site"

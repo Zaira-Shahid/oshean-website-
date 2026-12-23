@@ -21,6 +21,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-wrap justify-between gap-3 border-t border-[#23446e] pt-5 text-[13px]">
           <span>© 2026 OSHEAN. All rights reserved.</span>
+          <span><a href="/policies" className="!text-[#c5d2de]">Privacy · Terms</a> · Social links when accounts are live</span>
         </div>
       </div>
     </footer>

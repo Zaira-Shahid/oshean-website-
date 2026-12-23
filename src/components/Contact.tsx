@@ -29,8 +29,8 @@ export default function Contact() {
   }
 
   return (
-    <section id="partner" className="bg-white">
-      <div className="wrap flex flex-wrap gap-12 py-16 md:py-[88px]">
+    <section id="partner" className="bg-mist">
+      <div className="wrap flex flex-wrap gap-12 py-16 md:py-20">
         <div className="min-w-0 flex-[1_1_380px]">
           <p className="eyebrow text-rust">Get in touch</p>
           <h2 className="h2 mb-4">Let’s build a safer workplace together</h2>
@@ -42,7 +42,7 @@ export default function Contact() {
           </ul>
         </div>
 
-        <form onSubmit={onSubmit} className="grid min-w-0 flex-[1_1_460px] grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4 rounded-[14px] bg-mist p-8">
+        <form onSubmit={onSubmit} className="grid min-w-0 flex-[1_1_460px] grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4 rounded-[14px] border border-line bg-white p-8">
           <label className="flex flex-col gap-1.5 text-sm font-semibold text-navy">
             Name
             <input name="name" type="text" required autoComplete="name" className={field} />

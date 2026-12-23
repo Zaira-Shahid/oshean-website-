@@ -8,7 +8,7 @@ export default function LearningPathway() {
   const sel = levels[active];
   return (
     <section id="training" className="bg-white">
-      <div className="wrap py-16 md:py-[88px]">
+      <div className="wrap py-16 md:py-20">
         <p className="eyebrow text-[#8a6400]">Learning pathway</p>
         <h2 className="h2 mb-3">From your first course to a Masters</h2>
         <p className="lead mb-9">Pick a step to see what it covers.</p>

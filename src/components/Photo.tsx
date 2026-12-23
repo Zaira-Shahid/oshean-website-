@@ -23,7 +23,7 @@ export default function Photo({ src, alt, brief, className = "" }: Props) {
       aria-label={alt}
       className={`flex items-center justify-center bg-[#dce6ee] p-3 text-center text-sm font-medium text-[#3d5166] ${className}`}
     >
-      {brief}
+      {brief.replace(/^Photo:/, "Real photo:").replace(/^Video:/, "Real video:")}
     </div>
   );
 }
